@@ -1,0 +1,19 @@
+experiment: Exp_AB_Coreset_Ablation_and_PaDiM_Baseline
+dataset: VisA
+categories: [pcb1, pcb2, pcb3, pcb4]
+image_size: [224, 224]
+train_batch_size: 32
+eval_batch_size: 32
+seed_protocol: per_class_seed_42
+patchcore:
+  backbone: resnet18
+  layers: [layer2, layer3]
+  coreset_ratios: [0.001, 0.005, 0.01, 0.05]
+  num_neighbors: 9
+  latency_warmup_frames: 100
+  latency_timed_frames: 1000
+padim:
+  backbone: resnet18
+  layers: [layer1, layer2, layer3]
+  n_features: 100
+  device: cpu_subprocess_CUDA_VISIBLE_DEVICES_empty

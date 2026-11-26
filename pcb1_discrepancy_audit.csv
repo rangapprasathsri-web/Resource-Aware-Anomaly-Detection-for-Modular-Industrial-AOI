@@ -1,0 +1,4 @@
+method,image_auroc_pct
+Engine.test() FP32,91.83
+Same-checkpoint sklearn FP32,91.83
+Same-checkpoint sklearn FP16,91.73

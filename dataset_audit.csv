@@ -1,0 +1,5 @@
+category,train_normal,train_anomalous,test_normal,test_anomalous,raw_resolution,masks_available
+pcb1,904,0,100,100,1404x1070,True
+pcb2,901,0,100,100,1404x1070,True
+pcb3,905,0,101,100,1562x960,True
+pcb4,904,0,101,100,1358x1104,True

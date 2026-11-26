@@ -1,0 +1,5 @@
+model,category,image_auroc_pct,pixel_auroc_pct,image_f1_pct,pixel_f1_pct,train_time_s,eval_time_s
+A3_PaDiM_ResNet18_CPU,pcb1,84.03,98.07,79.61,26.87,133.33,38.31
+A3_PaDiM_ResNet18_CPU,pcb2,76.49,95.71,73.03,9.74,131.13,35.87
+A3_PaDiM_ResNet18_CPU,pcb3,77.93,96.15,73.93,18.99,123.03,35.19
+A3_PaDiM_ResNet18_CPU,pcb4,89.1,96.54,85.58,23.86,130.11,37.89

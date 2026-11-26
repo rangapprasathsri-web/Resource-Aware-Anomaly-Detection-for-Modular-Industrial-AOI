@@ -1,0 +1,13 @@
+experiment: Exp_C_InBank_Normal_Thresholding_Audit
+dataset: VisA
+categories: [pcb1, pcb2, pcb3, pcb4]
+model: Patchcore
+backbone: resnet18
+coreset_sampling_ratio: 0.01
+num_neighbors: 9
+image_size: [224, 224]
+seed: 42
+val_normal_fraction: 0.15
+quantiles: [0.95, 0.99]
+quantile_method: numpy.quantile_linear_default
+calibration_note: In-bank normal subset drawn from dm.train_data after engine.fit() on 100% of train_data (see paper Sec. 5.3).

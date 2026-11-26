@@ -1,0 +1,37 @@
+{
+  "dataset_name": "VisA (Visual Anomaly)",
+  "dataset_license": "CC BY 4.0 (AWS Open Data: s3://amazon-visual-anomaly/VisA_20220922.tar)",
+  "dataset_root": "./datasets/visa",
+  "categories": [
+    "pcb1",
+    "pcb2",
+    "pcb3",
+    "pcb4"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "primary_seed": 42,
+  "multi_seeds": [
+    42,
+    123,
+    2026
+  ],
+  "coreset_ratios": [
+    0.001,
+    0.005,
+    0.01,
+    0.05
+  ],
+  "num_neighbors": 9,
+  "val_normal_fraction": 0.15,
+  "latency_warmup": 100,
+  "latency_timed": 1000,
+  "run_priority2_wideresnet": true,
+  "run_priority2_padim": true,
+  "run_priority3_efficientad": true,
+  "efficientad_max_epochs": 10,
+  "run_priority3_multiseed_pcb1": true,
+  "positive_class_definition": "Anomalous (defective) = 1, Normal (defect-free) = 0"
+}

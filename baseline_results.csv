@@ -1,0 +1,7 @@
+model,status,category,image_auroc_pct,pixel_auroc_pct,image_f1_pct,pixel_f1_pct,train_seconds,eval_seconds,memory_bank_mb,peak_vram_allocated_mb,median_latency_ms,p95_latency_ms,p99_latency_ms,notes
+A1_PatchCore_ResNet18,OK,pcb1,91.83,99.25,84.62,78.29,118.65,19.94,10.886,3001.37,5.686,7.688,9.82,"backbone=resnet18, layers=layer2+3, 224x224, coreset=1%, k=9"
+A1_PatchCore_ResNet18,OK,pcb2,90.07,97.36,85.0,14.58,118.1,19.11,10.849,3013.34,5.569,6.309,7.703,"backbone=resnet18, layers=layer2+3, 224x224, coreset=1%, k=9"
+A1_PatchCore_ResNet18,OK,pcb3,92.02,98.26,85.43,23.97,115.7,18.38,10.898,3027.9,5.561,6.371,7.815,"backbone=resnet18, layers=layer2+3, 224x224, coreset=1%, k=9"
+A1_PatchCore_ResNet18,OK,pcb4,98.57,98.32,94.47,40.94,117.28,19.07,10.886,3024.76,5.608,6.375,7.683,"backbone=resnet18, layers=layer2+3, 224x224, coreset=1%, k=9"
+A3_PaDiM_ResNet18,FAILED (AcceleratorError),pcb1,,,,,,,,,,,,"AcceleratorError: CUDA error: an illegal memory access was encountered
+Search for `cudaErrorIllegalAddress' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.ht"

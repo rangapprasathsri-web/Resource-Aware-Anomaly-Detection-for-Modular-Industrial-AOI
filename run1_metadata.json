@@ -1,0 +1,50 @@
+{
+  "environment": {
+    "timestamp_utc": "2026-11-24T13:46:07.118589+00:00",
+    "python_version": "3.13.16",
+    "torch_version": "2.14.1+cu130",
+    "anomalib_version": "2.7.1",
+    "timm_version": "1.0.31",
+    "total_ram_gb": 13.61,
+    "seed": 42,
+    "accelerator": "gpu",
+    "device_name": "Tesla T4",
+    "nvidia_smi": "Tesla T4, 580.82.07, 15360 MiB",
+    "cuda_version": "13.0"
+  },
+  "config": {
+    "dataset": "VisA (CC BY 4.0)",
+    "dataset_root": "./datasets/visa",
+    "backbone": "resnet18",
+    "layers": [
+      "layer2",
+      "layer3"
+    ],
+    "coreset_sampling_ratio": 0.01,
+    "num_neighbors": 9,
+    "image_size": [
+      224,
+      224
+    ],
+    "train_batch_size": 32,
+    "eval_batch_size": 32,
+    "num_workers": 0,
+    "warmup_iters": 50,
+    "timed_iters": 1000,
+    "seed": 42,
+    "selected_classes": [
+      "pcb1",
+      "pcb2",
+      "pcb3",
+      "pcb4",
+      "candle",
+      "capsules",
+      "cashew",
+      "chewinggum",
+      "fryum",
+      "macaroni1",
+      "macaroni2",
+      "pipe_fryum"
+    ]
+  }
+}

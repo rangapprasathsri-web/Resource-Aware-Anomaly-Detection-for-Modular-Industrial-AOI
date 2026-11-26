@@ -1,0 +1,14 @@
+experiment: Exp_D_FiveSeed_Reliability_0p5
+dataset: VisA
+categories: [pcb1, pcb2, pcb3, pcb4]
+model: Patchcore
+backbone: resnet18
+layers: [layer2, layer3]
+coreset_sampling_ratio: 0.005
+num_neighbors: 9
+image_size: [224, 224]
+train_batch_size: 32
+eval_batch_size: 32
+seeds: [42, 123, 2026, 7, 99]
+latency_pcb1_warmup_frames: 50
+latency_pcb1_timed_frames: 300

@@ -1,0 +1,9 @@
+model,category,threshold_policy,val_normal_n,threshold_value,TP,TN,FP,FN,precision_pct,recall_pct,f1_pct,FPR_pct,FNR_pct,positive_class
+A1_PatchCore_ResNet18,pcb1,val_normal_p95,136,10.935833,95,60,40,5,70.37,95.0,80.85,40.0,5.0,Anomalous (1)
+A1_PatchCore_ResNet18,pcb1,val_normal_p99,136,11.070613,94,68,32,6,74.6,94.0,83.19,32.0,6.0,Anomalous (1)
+A1_PatchCore_ResNet18,pcb2,val_normal_p95,135,9.840295,93,59,41,7,69.4,93.0,79.49,41.0,7.0,Anomalous (1)
+A1_PatchCore_ResNet18,pcb2,val_normal_p99,135,10.038486,88,75,25,12,77.88,88.0,82.63,25.0,12.0,Anomalous (1)
+A1_PatchCore_ResNet18,pcb3,val_normal_p95,136,9.498357,94,51,50,6,65.28,94.0,77.05,49.5,6.0,Anomalous (1)
+A1_PatchCore_ResNet18,pcb3,val_normal_p99,136,9.857368,88,83,18,12,83.02,88.0,85.44,17.82,12.0,Anomalous (1)
+A1_PatchCore_ResNet18,pcb4,val_normal_p95,136,9.062994,100,68,33,0,75.19,100.0,85.84,32.67,0.0,Anomalous (1)
+A1_PatchCore_ResNet18,pcb4,val_normal_p99,136,9.139892,99,73,28,1,77.95,99.0,87.22,27.72,1.0,Anomalous (1)

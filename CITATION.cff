@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or benchmark data, please cite our IRIS 2027 paper."
+title: "Resource-Aware Anomaly Detection for Modular Industrial AOI: Accuracy-Latency-Memory Benchmarking and Edge Deployment Feasibility"
+type: software
+authors:
+  - family-names: "Iyyappan"
+    given-names: "Srirangapprasath"
+    email: "rangapprasathsri@gmail.com"
+    affiliation: "Rathinam Technical Campus, Coimbatore, Tamil Nadu, India"
+  - family-names: "S"
+    given-names: "Sandeep Kumar"
+    affiliation: "Rathinam Technical Campus, Coimbatore, Tamil Nadu, India"
+  - family-names: "M"
+    given-names: "Manikandan"
+    affiliation: "Rathinam Technical Campus, Coimbatore, Tamil Nadu, India"
+  - family-names: "K"
+    given-names: "Muthusamy"
+    affiliation: "Rathinam Technical Campus, Coimbatore, Tamil Nadu, India"
+license: MIT
+version: "1.0.0"
+date-released: "2026-11-26"

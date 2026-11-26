@@ -1,0 +1,12 @@
+experiment: Run1_12Class_VisA_Reference
+dataset: VisA
+categories: [pcb1, pcb2, pcb3, pcb4, candle, capsules, cashew, chewinggum, fryum, macaroni1, macaroni2, pipe_fryum]
+model: Patchcore
+backbone: resnet18
+layers: [layer2, layer3]
+image_size: [224, 224]
+coreset_sampling_ratio: 0.01
+num_neighbors: 9
+train_batch_size: 32
+eval_batch_size: 32
+seed_protocol: global_seed_42_once_before_loop
